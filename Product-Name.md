@@ -2,13 +2,10 @@ Put your product name idea here and we will pick one at the end of the year:
 
 1. коза - Google says goat in Serbian.
 2. kambing - Google says goat in Filipino. 
-3.  
-...
-
-
-
-
-
+3. Project4Devs
+4. DevLocator
+5. iwannagodev
+6. GOATree
 
 
 
