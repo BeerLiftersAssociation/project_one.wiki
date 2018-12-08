@@ -8,6 +8,7 @@ Put your product name idea here and we will pick one at the end of the year:
 6. GOATree
 7. DevSpot
 8. DevReq
+9. DevOpps (Opportunity)
 
 
 
