@@ -6,6 +6,8 @@ Put your product name idea here and we will pick one at the end of the year:
 4. DevLocator
 5. iwannagodev
 6. GOATree
+7. DevSpot
+8. DevReq
 
 
 
